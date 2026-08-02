@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Parental Control</string>
+    <string name="choose_apps_title">اختيار التطبيقات المسموحة</string>
+    <string name="accessibility_service_description">تُستخدم هذه الخدمة لمراقبة التطبيقات المفتوحة وتطبيق القائمة البيضاء التي حددها الوالد.</string>
+    <string name="set_pin_title">قم بإنشاء كلمة سر</string>
+    <string name="enter_pin_title">أدخل كلمة السر</string>
+    <string name="lock_mode_label">وضع القفل</string>
+    <string name="choose_apps_button">اختيار التطبيقات المسموحة</string>
+    <string name="enable_device_admin">تفعيل صلاحية مسؤول الجهاز</string>
+    <string name="parent_unlock">فتح بواسطة الوالد</string>
+    <string name="wrong_pin">كلمة سر خاطئة</string>
+    <string name="save">حفظ</string>
+    <string name="enter">دخول</string>
+</resources>
